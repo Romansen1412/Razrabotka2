@@ -5,6 +5,9 @@
 Для запуска проверок в Python 3.12 выполните команды по порядку.
 
 python -m pip install -r requirements.txt
+
 ruff check .
+
 pytest
+
 pip-audit -r requirements.txt
